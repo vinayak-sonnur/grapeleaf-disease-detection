@@ -1,0 +1,6 @@
+train: C:\Users\Vinayak Sonnur\Desktop\Augmentedimg\images\train
+val: C:\Users\Vinayak Sonnur\Desktop\Augmentedimg\images\val
+test: C:\Users\Vinayak Sonnur\Desktop\Augmentedimg\images\test
+
+nc: 4
+names: ['BlackRot', 'ESCA', 'Leaf Blight', 'Healthy']
