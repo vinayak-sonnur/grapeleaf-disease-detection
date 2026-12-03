@@ -2,14 +2,6 @@
 
 
 
-\## Contributors
-
-
-
-\*\*Vinayak Sukhadev Sonnur\*\*
-
-
-
 \## Project Overview
 
 
@@ -238,15 +230,6 @@ Refer to the `datasets/` directory for the dataset and configuration.
 
 
 
-Add the names of the project contributors here.
-
-
-
-\## License
-
-
-
-Add the applicable project and dataset licensing information before public distribution.
-
+\*\*Vinayak Sukhadev Sonnur\*\*
 
 
